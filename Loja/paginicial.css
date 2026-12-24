@@ -16,31 +16,45 @@ body{
 }
 
 footer{
-    background-color: rgb(0, 0, 0);
+    background-color: rgb(216, 147, 207);
     width: 100vw;
     display: flex;
     justify-content: center;
     align-items: center;
     
+    box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.144);
+ 
 }
 
 footer > h1{
+
     font-family: "Akira";
-    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.164);
+    color: rgb(253, 253, 253);
     margin: 0;
-    padding: 30px 0px 30px 0px;
+    padding: 50px 0px 50px 0px;
+    font-size: 40px;
 }
 
 main {
     width: 100vw;
     height: 100vh;
-    background-color: white;
+    background-color: rgb(167, 166, 166);
 }
-main > #feed {
-    margin: auto;
-    background-color: rgb(255, 254, 254);
-    width: 900px;
-    height: 100vh;
-    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.158);
+main > #carrosel {
+   filter: blur(1.6px);
+    background-image: url("imagens/perfumes3.jpg");
+    background-repeat: none;
+    background-size: cover;
+ 
+    background-position: center center;
+    width: 100vw;
+    height: 700px;
+    box-shadow:  inset 0px 0px 40px rgba(0, 0, 0, 0.658) ;
 
 }
+
+
+main > #feed{
+    
+} 
