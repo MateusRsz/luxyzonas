@@ -1,2 +1,46 @@
 @charset "UTF-8"; 
-/*isso é para deixar compativel com nossas acentuações do portugues
+/*isso é para deixar compativel com nossas acentuações do portugues*/
+@font-face {
+    font-family: "Akira";
+    src: url("fonts/Akira\ Expanded\ Demo.otf");
+}
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+footer{
+    background-color: rgb(0, 0, 0);
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+footer > h1{
+    font-family: "Akira";
+    color: white;
+    margin: 0;
+    padding: 30px 0px 30px 0px;
+}
+
+main {
+    width: 100vw;
+    height: 100vh;
+    background-color: white;
+}
+main > #feed {
+    margin: auto;
+    background-color: rgb(255, 254, 254);
+    width: 900px;
+    height: 100vh;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.158);
+
+}
